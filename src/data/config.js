@@ -16,17 +16,17 @@ export const BUSINESS_CONFIG = {
 
   // Configurable WhatsApp number in international format WITHOUT '+' or spaces
   // Example for India (+91 98765 43210): '919876543210'
-  whatsappNumber: '910000000000',
+  whatsappNumber: '919892806121',
   isWhatsAppPlaceholder: true,
 
   // Placeholder phone number (update with verified business phone)
-  phoneDisplay: '+91 XXXXX XXXXX',
-  phoneHref: 'tel:+910000000000',
+  phoneDisplay: '+919892806121 ',
+  phoneHref: 'tel:+919892806121',
   isPhonePlaceholder: true,
 
   // Placeholder email address (update with verified business email)
-  emailDisplay: 'contact@example-agclogistic.in',
-  emailHref: 'mailto:contact@example-agclogistic.in',
+  emailDisplay: 'satiramchaudhary5@gmail.com',
+  emailHref: 'mailto:satiramchaudhary5@gmail.com',
   isEmailPlaceholder: true,
 
   // Address placeholder (set hasVerifiedAddress: true once confirmed)
