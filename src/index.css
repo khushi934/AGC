@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --color-navy-950: #0a192f;
+  --color-navy-900: #0f2444;
+  --color-navy-800: #1a365d;
+  --color-navy-700: #2a4365;
+  --color-navy-50: #f8fafc;
+  --color-accent-600: #d9531e;
+  --color-accent-700: #b83d10;
+  --color-accent-50: #fef7ee;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #1e293b;
+    line-height: 1.7;
+    font-size: 1rem; /* 16px base */
+  }
+
+  /* Enhanced readability for Devanagari Hindi font */
+  html[lang="hi"] body {
+    line-height: 1.8;
+  }
+
+  input, textarea, select, button {
+    font-family: inherit;
+  }
+}
