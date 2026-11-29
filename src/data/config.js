@@ -17,7 +17,7 @@ export const BUSINESS_CONFIG = {
   // Configurable WhatsApp number in international format WITHOUT '+' or spaces
   // Example for India (+91 98765 43210): '919876543210'
   whatsappNumber: '919892806121',
-  isWhatsAppPlaceholder: true,
+  isWhatsAppPlaceholder: false,
 
   // Placeholder phone number (update with verified business phone)
   phoneDisplay: '+919892806121 ',
