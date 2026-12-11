@@ -12,7 +12,7 @@ export const BUSINESS_CONFIG = {
   parentCompanyHi: 'एजीसी लॉजिस्टिक एंड जनरल ऑर्डर सप्लायर',
 
   // Public site origin used for canonical URLs and Open Graph tags
-  siteUrl: 'https://allindiatransporttruckguide.com',
+  siteUrl: 'https://agclogistics.netlify.app',
 
   // Configurable WhatsApp number in international format WITHOUT '+' or spaces
   // Example for India (+91 98765 43210): '919876543210'

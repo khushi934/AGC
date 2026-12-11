@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://allindiatransporttruckguide.com/sitemap.xml
+Sitemap: https://agclogistics.netlify.app/sitemap.xml
